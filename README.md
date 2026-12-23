@@ -41,13 +41,12 @@ I'm an Information Technology student who enjoys building practical web tools an
 
 | Project | What it does | Live demo |
 |---|---|---|
-| 👥 [**Student Group Management System**](https://github.com/ahmadkaddah/student-group-management-system) | Interactive Discrete Mathematics project for exploring sets and set operations across student groups, with Venn diagrams and inclusion–exclusion checks. <br>مشروع تفاعلي في الرياضيات المتقطعة لاستكشاف المجموعات وعملياتها بين مجموعات الطلاب، مع مخططات Venn والتحقق بمبدأ الشمول والاستبعاد. | [Open](https://ahmadkaddah.github.io/student-group-management-system/) |
+| 🔗 [**for-contact**](https://github.com/ahmadkaddah/for-contact) | My personal links page: social accounts, certificates, projects, and small interactive pages. <br>صفحة روابطي الشخصية وشهاداتي ومشاريعي. | [Open](https://www.d7m0s.site/) |
+| 🕌 [**Tarek-Alkaer — طريق الخير**](https://github.com/ahmadkaddah/Tarek-Alkaer) | A platform bringing together remembrance of Allah, useful knowledge, and charitable works. <br>منصة تجمع ذكر الله والعلم النافع والأعمال الخيرية. | [Open](https://ahmadkaddah.github.io/Tarek-Alkaer/) |
+| 🛍️ [**Ecommerce Shop**](https://github.com/ahmadkaddah/ecommerce-shop) | An Arabic e-commerce front-end: clothing store with categories, search, product, checkout, and payment pages. <br>واجهة متجر ملابس عربي كاملة الصفحات. | [Open](https://ahmadkaddah.github.io/ecommerce-shop/) |
 | 🛡️ [**Security Playground**](https://github.com/ahmadkaddah/Security-Playground) | Interactive demos for learning common web vulnerabilities such as XSS, SQL injection, CSRF, IDOR, and clickjacking. <br>عروض تفاعلية لتعلم ثغرات الويب الشائعة بطريقة آمنة. | [Open](https://ahmadkaddah.github.io/Security-Playground/) |
-| 🕌 [**Sanctuary — مَلاذ**](https://github.com/ahmadkaddah/Sanctuary) | A calm web app for listening to verses from the Holy Quran. <br>تطبيق ويب هادئ للاستماع إلى آيات القرآن الكريم. | [Open](https://ahmadkaddah.github.io/Sanctuary/) |
 | 🎨 [**ChromaDash**](https://github.com/ahmadkaddah/ChromaDash) | A color-palette and gradient tool with favorites and export options for CSS, JSON, and PNG. <br>أداة لإنشاء لوحات الألوان والتدرجات وتصديرها بصيغ مختلفة. | [Open](https://ahmadkaddah.github.io/ChromaDash/) |
-| ▶️ [**listlyzer**](https://github.com/ahmadkaddah/listlyzer) | A YouTube playlist analyzer that shows total duration, views, and playback time at different speeds. <br>محلل لقوائم تشغيل يوتيوب يعرض المدة والمشاهدات ووقت التشغيل بسرعات مختلفة. | [Open](https://ahmadkaddah.github.io/listlyzer/) |
-| 🔑 [**passkey**](https://github.com/ahmadkaddah/passkey) | A secure password generator and strength checker, including passphrase-based passwords. <br>مولد كلمات مرور آمنة مع فحص قوتها وإنشاء كلمات مرور من جمل سرية. | [Open](https://ahmadkaddah.github.io/passkey/) |
-| 🔗 [**LinkNova**](https://github.com/ahmadkaddah/LinkNova) | A link-shortening dashboard concept with click analytics and traffic insights. <br>واجهة لإدارة الروابط المختصرة مع تحليلات للنقرات ومصادر الزيارات. | [Open](https://ahmadkaddah.github.io/LinkNova/) |
+| ✅ [**ToDo**](https://github.com/ahmadkaddah/ToDo) | A daily task and habit tracker with statistics, built in Arabic. <br>متتبع مهام وعادات يومية مع إحصائيات بالعربي. | [Open](https://ahmadkaddah.github.io/ToDo/) |
 
 ## Current focus | تركيزي الحالي
 
